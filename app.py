@@ -3,10 +3,10 @@ import random
 
 # ---------------------------------------------------------------
 # HAFTALIK İÇERİK
-# Yeni hafta eklemek için bu sözlüğe yeni bir anahtar eklemek yeterli.
+# Yeni ödev eklemek için bu sözlüğe '7. Ödev – <mail tarihi>' anahtarı eklemek yeterli.
 # ---------------------------------------------------------------
 haftalik = {
-    "8. Hafta": {
+    "1. Ödev – 9 Ekim 2026": {
         "konu": "Aile, kendini tanıtma, ulaşım araçları (Wochenendaufgabe 1)",
         "teslim": "12 Ekim 2026 Pazartesi",
         "metodbox": "09.10.2026",
@@ -38,7 +38,7 @@ haftalik = {
             "https://wordwall.net/resource/120767036?wwmethod=link",
         ],
     },
-    "9. Hafta": {
+    "2. Ödev – 23 Ekim 2026": {
         "konu": "Hobiler, fiiller, okul dersleri (Wochenendaufgabe 2)",
         "teslim": "26 Ekim 2026 Pazartesi",
         "metodbox": "23.10.2026",
@@ -69,7 +69,7 @@ haftalik = {
             "https://wordwall.net/resource/63782352?wwmethod=link",
         ],
     },
-    "10. Hafta": {
+    "3. Ödev – 6 Kasım 2026": {
         "konu": "Ulaşım araçları, okul dersleri, en sevdiğim ders (Wochenendaufgabe 3)",
         "teslim": "9 Kasım 2026 Pazartesi",
         "metodbox": "06.11.2026",
@@ -101,7 +101,7 @@ haftalik = {
             "https://wordwall.net/resource/63782352?wwmethod=link",
         ],
     },
-    "Ara Tatil": {
+    "4. Ödev – 13 Kasım 2026 (Ara Tatil)": {
         "konu": "Hafta sonu etkinlikleri, şehirdeki yerler (Arbeitsblatt 3)",
         "teslim": "Ara tatil dönüşü",
         "metodbox": None,
@@ -134,7 +134,7 @@ haftalik = {
             "https://wordwall.net/resource/119179068?wwmethod=link",
         ],
     },
-    "11. Hafta": {
+    "5. Ödev – 27 Kasım 2026": {
         "konu": "Okuma (Asya), yerler, fiiller, soru kelimeleri (Wochenendaufgabe 4)",
         "teslim": "30 Kasım 2026 Pazartesi",
         "metodbox": "01.12.2026",
@@ -165,7 +165,7 @@ haftalik = {
             "https://wordwall.net/resource/63782352?wwmethod=link",
         ],
     },
-    "12. Hafta": {
+    "6. Ödev – 11 Aralık 2026": {
         "konu": "Orte in der Stadt – Şehirdeki yerler, links / rechts (Wochenendaufgabe 5)",
         "teslim": "14 Aralık 2026 Pazartesi",
         "metodbox": "11.12.2026",
@@ -230,7 +230,7 @@ st.markdown("""
         Yolculukta, arabada ya da bilgisayarın olmadığı zamanlarda telefondan açıp oyun oynayarak ve mini quiz çözerek Almanca tekrar yapılabilir.
     </p>
     <p style='font-size: 16px; color: #d32f2f; font-weight: bold;'>
-        🚀 Her hafta yeni ödevler geldikçe listeye eklenecek. Viel Spaß! 🎉
+        🚀 Yeni ödev mailleri geldikçe listeye eklenecek. Viel Spaß! 🎉
     </p>
 </div>
 """, unsafe_allow_html=True)
@@ -238,7 +238,7 @@ st.markdown("""
 st.markdown("---")
 
 haftalar = list(haftalik.keys())
-secim = st.selectbox("🎯 Çalışmak istediğin haftayı seç:", haftalar, index=len(haftalar) - 1)
+secim = st.selectbox("🎯 Çalışmak istediğin ödevi seç (mail tarihine göre):", haftalar, index=len(haftalar) - 1)
 h = haftalik[secim]
 st.markdown("---")
 
@@ -297,7 +297,7 @@ with sekme_quiz:
 # --- Links / Rechts harita oyunu ---
 with sekme_harita:
     if not h.get("harita"):
-        st.write("Bu oyun 12. haftadan itibaren var. 12. Hafta'yı seç! 🗺️")
+        st.write("Bu oyun 6. ödevden (11 Aralık 2026) itibaren var. Onu seç! 🗺️")
     else:
         st.subheader("🗺️ Şehir haritası: links mi, rechts mi?")
         for sira in h["harita"]:
