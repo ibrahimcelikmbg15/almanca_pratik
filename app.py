@@ -207,6 +207,48 @@ haftalik = {
             "https://wordwall.net/resource/63782352?wwmethod=link",
         ],
     },
+    "7. Ödev – 25 Aralık 2026": {
+        "konu": "Okuma (Leo ve Anna), heceler, haben fiili, şehrim (Wochenendaufgabe 6)",
+        "teslim": "28 Aralık 2026 Pazartesi",
+        "metodbox": "25.12.2026",
+        "gorevler": [
+            "**Çalışma Kâğıdı (Wochenendaufgabe 6):** (A) Leo ve Anna metnini oku, soruları tam cümleyle cevapla · (B) Heceleri birleştirip fiilleri yaz · (C) **haben** fiilini doğru çek · (D) Şehrini anlat (*Meine Stadt heißt … / Es gibt … / Ich gehe gern …*) ve resmini çiz.",
+            "**Metodbox:** Ev Çalışmaları'ndaki 25.12.2026 tarihli video izlenecek.",
+            "**Kidzwonder:** Metodbox > Öğrenme Araçları > Kidzwonder'daki ödev yapılacak.",
+        ],
+        "ipucu": "**haben** çekimi: ich **habe** · du **hast** · er/sie/es **hat** · wir **haben** · ihr **habt** · sie/Sie **haben**. Yazma için örnek: *Meine Stadt heißt Denizli. Es gibt einen Park und ein Kino. Ich gehe gern in den Park.*",
+        "kelimeler": {
+            "hören": "dinlemek", "rechnen": "hesap yapmak", "turnen": "jimnastik yapmak",
+            "zeichnen": "resim çizmek", "sprechen": "konuşmak", "schreiben": "yazmak",
+            "Wann?": "Ne zaman?", "am Nachmittag": "öğleden sonra", "am Abend": "akşam",
+            "einen Spaziergang machen": "yürüyüş yapmak",
+            "Es gibt einen Park.": "Bir park var.", "Ich gehe gern ins Kino.": "Sinemaya gitmeyi severim.",
+            "Meine Stadt heißt Denizli.": "Benim şehrimin adı Denizli.",
+        },
+        "quiz": [
+            ("Alex ___ ein Fahrrad.", ["habe", "hat", "haben"], "hat"),
+            ("Wir ___ ein Buch.", ["haben", "habt", "hast"], "haben"),
+            ("Ich ___ eine Katze.", ["hat", "habe", "hast"], "habe"),
+            ("Du ___ einen Ball.", ["hast", "habt", "hat"], "hast"),
+            ("Ihr ___ einen Hund.", ["haben", "habt", "habe"], "habt"),
+            ("Hece birleştir: rech + ___", ["nen", "ben", "chen"], "nen"),
+            ("Hece birleştir: schrei + ___", ["ren", "ben", "nen"], "ben"),
+            ("Hece birleştir: spre + ___", ["chen", "nen", "ren"], "chen"),
+            ("Wohin gehen Anna und Leo am Nachmittag?", ["Sie gehen ins Kino.", "Sie gehen in den Park.", "Sie gehen in die Schule."], "Sie gehen in den Park."),
+            ("Wann gehen sie ins Kino?", ["Am Nachmittag.", "Am Abend.", "Am Samstag."], "Am Abend."),
+            ("Woher kommt Anna?", ["Sie kommt aus Deutschland.", "Sie kommt aus München.", "Sie kommt aus der Türkei."], "Sie kommt aus Deutschland."),
+        ],
+        "wordwall": [
+            "https://wordwall.net/resource/119310331?wwmethod=link",
+            "https://wordwall.net/resource/21737678/links-rechts-oben-unten",
+            "https://wordwall.net/resource/120767036?wwmethod=link",
+            "https://wordwall.net/resource/120761523?wwmethod=link",
+            "https://wordwall.net/resource/119310979?wwmethod=link",
+            "https://wordwall.net/resource/119311374?wwmethod=link",
+            "https://wordwall.net/resource/119178243?wwmethod=link",
+            "https://wordwall.net/resource/63782352?wwmethod=link",
+        ],
+    },
 }
 
 EMOJI = {
@@ -297,7 +339,7 @@ with sekme_quiz:
 # --- Links / Rechts harita oyunu ---
 with sekme_harita:
     if not h.get("harita"):
-        st.write("Bu oyun 6. ödevden (11 Aralık 2026) itibaren var. Onu seç! 🗺️")
+        st.write("Bu ödevde harita oyunu yok. Oynamak için yukarıdan **6. Ödev – 11 Aralık 2026**'yı seç! 🗺️")
     else:
         st.subheader("🗺️ Şehir haritası: links mi, rechts mi?")
         for sira in h["harita"]:
